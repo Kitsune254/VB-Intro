@@ -1,0 +1,16 @@
+C:\Users\USER\source\repos\Intro\Intro\bin\Debug\net8.0-windows\Intro.exe
+C:\Users\USER\source\repos\Intro\Intro\bin\Debug\net8.0-windows\Intro.deps.json
+C:\Users\USER\source\repos\Intro\Intro\bin\Debug\net8.0-windows\Intro.runtimeconfig.json
+C:\Users\USER\source\repos\Intro\Intro\bin\Debug\net8.0-windows\Intro.dll
+C:\Users\USER\source\repos\Intro\Intro\bin\Debug\net8.0-windows\Intro.pdb
+C:\Users\USER\source\repos\Intro\Intro\obj\Debug\net8.0-windows\Intro.Form1.resources
+C:\Users\USER\source\repos\Intro\Intro\obj\Debug\net8.0-windows\Intro.vbproj.GenerateResource.cache
+C:\Users\USER\source\repos\Intro\Intro\obj\Debug\net8.0-windows\Intro.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\source\repos\Intro\Intro\obj\Debug\net8.0-windows\Intro.AssemblyInfoInputs.cache
+C:\Users\USER\source\repos\Intro\Intro\obj\Debug\net8.0-windows\Intro.AssemblyInfo.vb
+C:\Users\USER\source\repos\Intro\Intro\obj\Debug\net8.0-windows\Intro.vbproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\Intro\Intro\obj\Debug\net8.0-windows\Intro.dll
+C:\Users\USER\source\repos\Intro\Intro\obj\Debug\net8.0-windows\refint\Intro.dll
+C:\Users\USER\source\repos\Intro\Intro\obj\Debug\net8.0-windows\Intro.pdb
+C:\Users\USER\source\repos\Intro\Intro\obj\Debug\net8.0-windows\Intro.genruntimeconfig.cache
+C:\Users\USER\source\repos\Intro\Intro\obj\Debug\net8.0-windows\ref\Intro.dll

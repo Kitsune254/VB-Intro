@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USER\\source\\repos\\Intro\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AA8BCD44-E1E1-4A65-8934-319F8301966C}|Intro\\Intro.vbproj|c:\\users\\user\\source\\repos\\intro\\intro\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{AA8BCD44-E1E1-4A65-8934-319F8301966C}|Intro\\Intro.vbproj|solutionrelative:intro\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA8BCD44-E1E1-4A65-8934-319F8301966C}|Intro\\Intro.vbproj|c:\\users\\user\\source\\repos\\intro\\intro\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{AA8BCD44-E1E1-4A65-8934-319F8301966C}|Intro\\Intro.vbproj|solutionrelative:intro\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Intro\\Intro\\Form1.vb",
+              "RelativeDocumentMoniker": "Intro\\Form1.vb",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Intro\\Intro\\Form1.vb",
+              "RelativeToolTip": "Intro\\Form1.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-17T20:07:24.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Intro\\Intro\\Form1.vb",
+              "RelativeDocumentMoniker": "Intro\\Form1.vb",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Intro\\Intro\\Form1.vb [Design]",
+              "RelativeToolTip": "Intro\\Form1.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-17T20:05:58.828Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
